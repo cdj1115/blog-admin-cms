@@ -1,0 +1,32 @@
+export const articles = [
+  {
+    id: 1,
+    title: 'Building a Maintainable Personal Website',
+    category: 'Project Notes',
+    status: 'Published',
+    author: 'cdj1115',
+    views: 128,
+    date: '2026-06-09',
+    summary: 'How to structure a personal portfolio so it can grow into a long-term content system.',
+  },
+  {
+    id: 2,
+    title: 'Vue 3 and Express Layering',
+    category: 'Engineering',
+    status: 'Published',
+    author: 'cdj1115',
+    views: 96,
+    date: '2026-06-09',
+    summary: 'A practical split between frontend experience, backend boundaries, and database persistence.',
+  },
+  {
+    id: 3,
+    title: 'Designing a Blog Reading Flow',
+    category: 'Frontend',
+    status: 'Draft',
+    author: 'cdj1115',
+    views: 0,
+    date: '2026-06-12',
+    summary: 'Notes about list pages, filters, article details, reading time, and empty states.',
+  },
+];
